@@ -4,9 +4,11 @@ An e-learning platform built with WordPress, developed as a binome school projec
 
 LearnSphere lets users browse online courses and test their knowledge through interactive quizzes. The platform is built on a custom WordPress theme and a custom-built quiz plugin. All content (courses and quizzes) is manageable by the client through the WordPress admin interface, without any technical knowledge required.
 
-Live site: http://learnsphere-site.great-site.net/
-WordPress admin: http://learnsphere-site.great-site.net/wp-admin/
-School repository: https://github.com/EpitechWebAcademiePromo2027/W-CMS-200-PAR-2-1-learnsphere-13
+#### Live site: http://learnsphere-site.great-site.net/
+
+#### WordPress admin: http://learnsphere-site.great-site.net/wp-admin/
+
+#### School repository: https://github.com/EpitechWebAcademiePromo2027/W-CMS-200-PAR-2-1-learnsphere-13
 
 ---
 
